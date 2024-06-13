@@ -1,4 +1,4 @@
-# 1. Group 10 - Mouse Trap Project Wiki
+# 1. Group 10 - Mouse Trap Project
 
 ## 2. Table of Contents
 
