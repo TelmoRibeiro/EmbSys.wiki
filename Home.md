@@ -1,8 +1,8 @@
-# 1. Group 10 - Mouse Trap Project
+# 1. Group 10 - Mouse Trap Project Wiki
 
 ## 2. Table of Contents
 
-- [1. Group 10 - Mouse Trap Project](#1-group-10---mouse-trap-project)
+- [1. Group 10 - Mouse Trap Project Wiki](#1-group-10---mouse-trap-project-wiki)
   - [2. Table of Contents](#2-table-of-contents)
   - [3. Overview](#3-overview)
   - [4. Components](#4-components)
